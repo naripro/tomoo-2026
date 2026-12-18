@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>TOMOO 2026 クイズバトル</title>
+<meta name="claude:search" content="TOMOOの2026年の出来事をテーマにした10問のクイズゲーム。スピードで点数が決まり、結果リンクをシェアして友だちと順位を競う。ポップなデザイン。ファンクイズや順位バトルの別名でも探せる。">
+<meta name="description" content="TOMOOの2026年クイズ10問。結果をシェアして、友だちと順位バトル！">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOMOO 2026 クイズバトル">
+<meta property="og:description" content="全10問・スピードで勝負。結果リンクをシェアして順位を決めよう！">
+<meta property="og:url" content="https://naripro.github.io/tomoo-2026/quiz.html">
+<meta property="og:image" content="https://naripro.github.io/tomoo-2026/og-quiz.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://naripro.github.io/tomoo-2026/og-quiz.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800;900&display=swap">
+<style>
+:root{--bg:#fff3c4;--card:#fff;--ink:#1b1b3a;--blue:#2f6bff;--pink:#ff5fa2;--yel:#ffd23f;--mint:#2fd5a5;--sh:#1b1b3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17163a;--card:#262463;--ink:#fff3c4;--sh:#000;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17163a;--card:#262463;--ink:#fff3c4;--sh:#000;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
+body{margin:0;background:var(--bg);background-image:radial-gradient(circle at 12% 8%,rgba(255,95,162,.28) 0 90px,transparent 91px),radial-gradient(circle at 92% 22%,rgba(47,107,255,.25) 0 120px,transparent 121px),radial-gradient(circle at 80% 95%,rgba(47,213,165,.28) 0 110px,transparent 111px);color:var(--ink);font:700 16px/1.6 "M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Yu Gothic",system-ui,sans-serif;min-height:100vh}
+.app{max-width:560px;margin:0 auto;padding:16px 16px 48px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px}
+.logo{font-weight:900;font-size:22px;letter-spacing:.02em}
+.logo b{background:var(--pink);color:#fff;border-radius:10px;padding:0 8px;margin:0 4px;display:inline-block;transform:rotate(-4deg)}
+.logo i{font-style:normal;background:var(--yel);border:3px solid var(--ink);border-radius:10px;padding:0 8px;color:#1b1b3a}
+.bx{border:3px solid var(--ink);border-radius:20px;background:var(--card);box-shadow:0 6px 0 var(--sh);padding:20px}
+.btn{font:inherit;font-weight:900;font-size:17px;color:#1b1b3a;background:var(--yel);border:3px solid var(--ink);border-radius:16px;box-shadow:0 5px 0 var(--sh);padding:12px 18px;cursor:pointer;transition:transform .08s,box-shadow .08s;text-align:center;text-decoration:none;display:inline-block}
+.btn:active:not(:disabled){transform:translateY(4px);box-shadow:0 1px 0 var(--sh)}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn.blue{background:var(--blue);color:#fff}.btn.pink{background:var(--pink);color:#fff}.btn.mint{background:var(--mint)}.btn.sm{font-size:14px;padding:7px 12px}.btn.wide{width:100%}
+[hidden]{display:none!important}
+h1{margin:0 0 6px;font-size:34px;line-height:1.2;font-weight:900}
+h2{margin:0 0 10px;font-size:22px;font-weight:900}
+.mut{opacity:.75;font-size:14px;font-weight:700}
+input[type=text]{width:100%;font:inherit;font-weight:800;color:var(--ink);background:var(--bg);border:3px solid var(--ink);border-radius:14px;padding:11px 14px;margin:8px 0 14px}
+.ban{background:var(--mint);color:#1b1b3a;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;margin-bottom:14px;transform:rotate(-1deg)}
+.hud{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:900}
+.tb{height:16px;border:3px solid var(--ink);border-radius:99px;background:var(--card);overflow:hidden;margin-bottom:14px}
+.tb i{display:block;height:100%;width:100%;background:var(--mint);transition:width .1s linear}
+.qt{font-size:20px;font-weight:900;line-height:1.5;margin:0 0 16px}
+.ch{display:grid;gap:12px}
+.ch .btn{text-align:left;font-size:16px}
+.ch .btn:nth-child(1){background:#7fb0ff}.ch .btn:nth-child(2){background:#ff9cc7}.ch .btn:nth-child(3){background:var(--yel)}.ch .btn:nth-child(4){background:#8ff0cf}
+.ch .btn.ok{background:var(--mint);animation:pop .4s}.ch .btn.ng{background:#d9d9e6;color:#777;text-decoration:line-through}
+@keyframes pop{50%{transform:scale(1.04)}}
+.ex{margin-top:16px;border:3px dashed var(--ink);border-radius:16px;padding:12px 14px;background:var(--bg)}
+.ex a{color:var(--blue);font-weight:900}
+.big{font-size:64px;font-weight:900;line-height:1;color:var(--pink);text-shadow:3px 3px 0 var(--ink)}
+.rk{display:inline-block;background:var(--yel);color:#1b1b3a;border:3px solid var(--ink);border-radius:99px;padding:4px 16px;font-weight:900;margin:8px 0;transform:rotate(-2deg)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.row .btn{flex:1 1 140px}
+.li{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.li li{display:grid;grid-template-columns:40px 1fr auto;gap:8px;align-items:center;background:var(--bg);border:3px solid var(--ink);border-radius:14px;padding:8px 12px}
+.li li.me{background:var(--yel);color:#1b1b3a}
+.li b{font-size:20px;text-align:center}.li small{display:block;opacity:.7;font-weight:700}.li em{font-style:normal;font-size:18px;font-weight:900}
+.cf{position:fixed;top:-30px;font-size:26px;z-index:30;pointer-events:none;animation:fall 2.6s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.9}}
+.foot{margin-top:18px;font-size:12px;opacity:.75;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<header><div class="logo">TOMOO<b>2026</b><i>QUIZ</i></div><button class="btn sm blue" id="tr" type="button">🏆 ランキング</button></header>
+
+<section id="s-start">
+  <div class="ban" id="ch" hidden></div>
+  <div class="bx">
+    <h1>年表からクイズ！<br>全10問、スピード勝負 ⚡</h1>
+    <p class="mut">2026年のTOMOOさんの出来事から出題。早く正解するほど高得点です。結果リンクをシェアして、友だちと順位を決めよう。</p>
+    <label for="nm" class="mut">ニックネーム（12文字まで）</label>
+    <input type="text" id="nm" maxlength="12" placeholder="例：ともファン" autocomplete="off">
+    <button class="btn pink wide" id="go" type="button">スタート！</button>
+  </div>
+  <p class="foot">1問15秒 ／ 正解100点＋スピードボーナス＋連続正解ボーナス</p>
+</section>
+
+<section id="s-q" hidden>
+  <div class="hud"><span id="qn"></span><span id="sc"></span></div>
+  <div class="tb"><i id="tbar"></i></div>
+  <div class="bx">
+    <p class="qt" id="qt"></p>
+    <div class="ch" id="ch4"></div>
+    <div class="ex" id="ex" hidden><div id="exm"></div><div class="row"><button class="btn blue" id="nx" type="button">つぎへ ▶</button></div></div>
+  </div>
+</section>
+
+<section id="s-r" hidden>
+  <div class="bx" style="text-align:center">
+    <div class="mut">あなたのスコア</div>
+    <div class="big" id="rs"></div>
+    <div class="rk" id="rt"></div>
+    <div id="rd" class="mut"></div>
+    <div class="row">
+      <button class="btn blue" id="shx" type="button">Xでシェア</button>
+      <button class="btn mint" id="shc" type="button">リンクをコピー</button>
+    </div>
+    <input type="text" id="lk" readonly aria-label="結果リンク" style="margin-bottom:0;margin-top:12px;font-size:12px">
+    <div class="row"><button class="btn" id="rb" type="button">🏆 ランキングを見る</button><button class="btn pink" id="rt2" type="button">もう一回！</button></div>
+  </div>
+</section>
+
+<section id="s-b" hidden>
+  <div class="bx">
+    <h2>🏆 みんなのランキング</h2>
+    <p class="mut">友だちの結果リンクを開く／貼ると、ここに追加されます。ランキングは、あなたの端末に保存されます。</p>
+    <ol class="li" id="bl"></ol>
+    <label for="pa" class="mut" style="display:block;margin-top:16px">友だちの結果リンクを貼る</label>
+    <input type="text" id="pa" placeholder="結果リンクをここに貼り付け" autocomplete="off" style="margin-bottom:8px">
+    <div class="row"><button class="btn mint" id="pb" type="button">追加する</button><button class="btn blue" id="sb" type="button">ランキングを共有</button></div>
+    <input type="text" id="lk2" readonly hidden aria-label="ランキング共有リンク" style="font-size:12px;margin-bottom:0">
+    <p class="mut" id="bm" aria-live="polite"></p>
+    <div class="row"><button class="btn pink" id="bk" type="button">◀ もどる</button><button class="btn sm" id="cl" type="button">ランキングを消す</button></div>
+  </div>
+</section>
+<p class="foot">ファンの有志による非公式クイズです。点数は自己申告ベースの遊びで、公式な順位ではありません。<br><a href="./" style="color:inherit">年表ページ「TOMOO 2026」へ</a></p>
+</div>
+<script>
+var BASE="https://naripro.github.io/tomoo-2026/quiz.html",TAG="TOMOO2026クイズ",N=10,T=15;
+var Q=[
+["1月に配信された、TVアニメ『違国日記』のオープニング曲は？",["ソナーレ","高台","バースデイ","風味絶佳"],"「ソナーレ」は1/7に配信されました。",1],
+["1/9にMVが公開された、BREIMENとのコラボ曲は？",["ファンキースパイス","オセロ","餃子","ナイトウォーク"],"「ファンキースパイス feat.TOMOO」。アニメ『ハイスクール！奇面組』のOPです。",1],
+["ホールツアーのファイナル（2/27–28）の会場は？",["東京国際フォーラム ホールA","日本武道館","大阪城ホール","NHKホール"],"全国10都市12公演のファイナルでした。",2],
+["2/28に発表されたことは？",["初のアリーナツアー","武道館公演","新アルバム","海外公演"],"ツアーファイナルの日に、初のアリーナツアーが発表されました。",2],
+["3/15に出演したフェスは？",["超いきものがかりフェス","NUMBER SHOT","ROCK IN JAPAN","CEREMONY"],"いきものがかりのデビュー20周年フェス、DAY2に出演しました。",3],
+["4月に大成建設グループの新CMソングに決まった曲は？",["高台","ソナーレ","大人になったら","エンドレス"],"アルバム『DEAR MYSTERIES』収録の「高台」です。",4],
+["映画クレヨンしんちゃんの主題歌に決まった新曲は？",["大人になったら","バースデイ","風味絶佳","高台"],"6/4に発表。『奇々怪々！オラの妖怪バケ〜ション』の主題歌です。",6],
+["「大人になったら」のリリース日は？",["7/29","7/4","8/1","7/31"],"リリースは7/29。映画公開は7/31、MV公開は8/1でした。",7],
+["7/4に開催されたファンクラブライブの名前は？",["It’s YOU! vol.4","emerge","HERE RIVER HEAR","DEAR MYSTERIES TOUR"],"昭和女子大学人見記念講堂での開催でした。",7],
+["『CUT』8月号で語られた「どちらの世界とも言えない『◯◯』がある」の◯◯は？",["あわい","すきま","はざま","ひだまり"],"人間と妖怪の境界について語った言葉です。",7],
+["8/1に出演した、福岡の野外フェスは？",["NUMBER SHOT 2026","SUMMER SONIC","FUJI ROCK","超いきものがかりフェス"],"同じ日に「大人になったら」のMVも公開されました。",8],
+["メジャーデビュー日（8/3）にライブ映像が公開された曲は？",["オセロ","ソナーレ","高台","餃子"],"東京国際フォーラム公演の「オセロ」のライブ映像でした。",8],
+["8/7に出演した『ミュージックステーション』は何度目？",["3度目","初出演","2度目","5度目"],"3度目のMステ出演でした。",8],
+["9/30にサプライズ配信された「バースデイ」の特徴は？",["TOMOO史上最速のBPM","初の英語詞","しっとりバラード","初のインスト曲"],"TOMOOさんの楽曲で最速のBPMです。",9],
+["初のアリーナツアー2026のタイトルは？",["emerge","DEAR MYSTERIES","HERE RIVER HEAR","TWO MOON"],"神奈川2日間と大阪城ホールの全3公演が完売しました。",10],
+["ツアータイトル「emerge」に込められたイメージは？",["水から顔を出して新しく息をする","空高く飛び立つ","夜が明けて朝日が昇る","星が生まれる"],"水に洗われて新しくなるようなイメージだと語られました。",10],
+["10/20にゲスト出演したラジオ番組は？",["松田好花のオールナイトニッポン0(ZERO)","オールナイトニッポンX","ミュージックソン","オールナイトニッポンGOLD"],"10/7に出演が発表されました。",10],
+["アリーナツアー11/18–19の会場は？",["ぴあアリーナMM","横浜アリーナ","さいたまスーパーアリーナ","幕張メッセ"],"神奈川・ぴあアリーナMMで2日間開催されました。",11],
+["11/23の大阪城ホールで発表されたことは？",["弾き語りミニアルバムと弾き語りツアー","ドームツアー","新アルバム『TWO MOON』再発","初の海外ツアー"],"2027年春のミニアルバムと、ツアー“HERE RIVER HEAR”が発表されました。",11],
+["TVアニメ『ひらやすみ』（2027年1月放送）のエンディング曲は？",["風味絶佳","バースデイ","コントラスト","エンドレス"],"2027年1月9日からNHK総合で放送開始です。",11],
+["弾き語りツアー“HERE RIVER HEAR”のファイナル会場は？",["日本武道館（6/25）","大阪城ホール","横浜アリーナ","東京国際フォーラム"],"2度目の武道館で、弾き語りでは初です。",12],
+["12/23に発売予定のアナログ盤は？",["DEAR MYSTERIES","TWO MOON","emerge","風味絶佳"],"2枚組の重量盤LP（完全受注）です。",12]];
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function enc(o){return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function dec(c){try{c=c.replace(/-/g,"+").replace(/_/g,"/");while(c.length%4)c+="=";return JSON.parse(decodeURIComponent(escape(atob(c))))}catch(e){return null}}
+var board=ls("tq_b")||[],me=ls("tq_n")||"";
+function cmp(a,b){return b.s-a.s||a.t-b.t}
+function add(e){if(!e||typeof e.n!=="string"||!(e.s>=0&&e.s<=3000))return false;e={n:e.n.slice(0,12),s:e.s|0,c:Math.max(0,Math.min(N,e.c|0)),t:Math.max(0,Math.min(999,+e.t||0))};if(!e.n)return false;var x=board.filter(function(b){return b.n===e.n})[0];if(x){if(e.s>x.s||(e.s===x.s&&e.t<x.t)){x.s=e.s;x.c=e.c;x.t=e.t}}else board.push(e);board.sort(cmp);board=board.slice(0,100);ls("tq_b",board);return true}
+function ingest(txt){var m=String(txt).match(/[?&]([rb])=([\w-]+)/),k="r",c=String(txt).trim();if(m){k=m[1];c=m[2]}var o=dec(c);if(!o)return 0;if(k==="b"&&Array.isArray(o)){var n=0;o.slice(0,100).forEach(function(a){if(add({n:a[0],s:a[1],c:a[2],t:a[3]}))n++});return n}return add(o)?1:0}
+function show(id){["s-start","s-q","s-r","s-b"].forEach(function(s){$(s).hidden=s!==id});window.scrollTo(0,0)}
+var run,qi,score,streak,right,tsum,t0,tm,cur,prev="s-start";
+$("nm").value=me;
+$("go").onclick=function(){me=$("nm").value.trim().slice(0,12)||"ななし";ls("tq_n",me);run=shuf(Q).slice(0,N);qi=0;score=0;streak=0;right=0;tsum=0;show("s-q");ask()};
+function ask(){var q=run[qi],o=shuf([0,1,2,3]);cur={a:o.indexOf(0),q:q};$("qn").textContent="Q"+(qi+1)+" / "+N;$("sc").textContent=score+"点";$("qt").textContent=q[0];$("ex").hidden=true;$("ch4").innerHTML=o.map(function(i,p){return '<button class="btn" type="button" data-p="'+p+'">'+esc(q[1][i])+'</button>'}).join("");t0=Date.now();clearInterval(tm);tm=setInterval(tick,100);tick()}
+function left(){return Math.max(0,T-(Date.now()-t0)/1000)}
+function tick(){var l=left();$("tbar").style.width=(l/T*100)+"%";$("tbar").style.background=l<5?"var(--pink)":"var(--mint)";if(l<=0)res(-1)}
+$("ch4").onclick=function(e){var b=e.target.closest("button");if(b&&!b.disabled)res(+b.dataset.p)};
+function res(p){clearInterval(tm);var l=left(),ok=p===cur.a,msg;tsum+=T-l;document.querySelectorAll("#ch4 .btn").forEach(function(b,i){b.disabled=true;if(i===cur.a)b.classList.add("ok");else if(i===p)b.classList.add("ng")});if(ok){var g=100+Math.round(l/T*50)+Math.min(streak,5)*10;score+=g;streak++;right++;msg="⭕ 正解！ +"+g+"点"+(streak>1?"（"+streak+"連続）":"")}else{streak=0;msg=(p<0?"⏰ 時間切れ！":"❌ ざんねん！")}$("sc").textContent=score+"点";$("exm").innerHTML='<div style="font-size:18px;font-weight:900">'+msg+'</div><div>'+esc(cur.q[2])+' <a href="./#m'+cur.q[3]+'">年表で見る →</a></div>';$("nx").textContent=qi>=N-1?"結果を見る 🎉":"つぎへ ▶";$("ex").hidden=false}
+$("nx").onclick=function(){qi++;if(qi>=N)fin();else ask()};
+function ttl(s){return s>=1300?"👑 TOMOO博士":s>=1000?"🎫 ツアー皆勤賞":s>=700?"🎤 ライブ常連":s>=400?"🎹 ファン見習い":"✨ これから伸びしろ"}
+var link="",txt="";
+function fin(){var e={n:me,s:score,c:right,t:Math.round(tsum)};add(e);link=BASE+"?r="+enc(e);txt="TOMOO 2026クイズで"+score+"点（"+right+"/"+N+"問正解）"+ttl(score).slice(3)+"！あなたは何点？";$("rs").textContent=score;$("rt").textContent=ttl(score);$("rd").textContent=right+"/"+N+"問正解 ・ 合計"+Math.round(tsum)+"秒";$("lk").value=link;show("s-r");if(score>=700)conf()}
+function conf(){var em=["🎉","✨","🎹","🎤","💙","⭐"];for(var i=0;i<36;i++){var s=document.createElement("span");s.className="cf";s.textContent=em[i%em.length];s.style.left=Math.random()*100+"vw";s.style.animationDelay=Math.random()*1.2+"s";document.body.appendChild(s);setTimeout(function(x){x.remove()},4500,s)}}
+$("shx").onclick=function(){var u="https://twitter.com/intent/tweet?text="+encodeURIComponent(txt)+"&url="+encodeURIComponent(link)+"&hashtags="+encodeURIComponent(TAG);if(navigator.share&&/Mobi|Android/i.test(navigator.userAgent)){navigator.share({text:txt,url:link}).catch(function(){})}else window.open(u,"_blank","noopener")};
+function copy(t,done,el){el=el||$("lk");el.value=t;function man(){el.select();done("手動")}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done,man);else man()}
+$("shc").onclick=function(){copy(link,function(m){$("shc").textContent=m==="手動"?"上のリンクをコピー":"コピーしました ✓"})};
+$("rt2").onclick=function(){show("s-start")};
+function rank(){clearInterval(tm);prev=document.querySelector("section:not([hidden])").id;var h="";board.forEach(function(b,i){h+='<li class="'+(b.n===me?"me":"")+'"><b>'+(i<3?["🥇","🥈","🥉"][i]:i+1)+'</b><span>'+esc(b.n)+'<small>'+b.c+'/'+N+'問 ・ '+b.t+'秒</small></span><em>'+b.s+'</em></li>'});$("bl").innerHTML=h||'<li style="grid-template-columns:1fr">まだ誰もいません。クイズに挑戦するか、友だちのリンクを貼ってね！</li>';$("bm").textContent="";show("s-b")}
+$("tr").onclick=rank;$("rb").onclick=rank;
+$("bk").onclick=function(){show(prev==="s-b"||prev==="s-q"?"s-start":prev)};
+$("pb").onclick=function(){var n=ingest($("pa").value);$("pa").value="";$("bm").textContent=n?n+"人分を追加しました！":"読み取れませんでした。リンク全体を貼ってください。";if(n)rank2()};
+function rank2(){var m=$("bm").textContent;rank();$("bm").textContent=m}
+$("sb").onclick=function(){if(!board.length){$("bm").textContent="まだ共有できるランキングがありません";return}var l=BASE+"?b="+enc(board.map(function(b){return[b.n,b.s,b.c,b.t]}));$("lk2").hidden=false;copy(l,function(m){$("bm").textContent=m==="手動"?"下の欄のリンクをコピーしてね":"ランキング共有リンクをコピーしました！みんなに送ろう"},$("lk2"));};
+var clr=0;$("cl").onclick=function(){if(!clr){clr=1;$("cl").textContent="本当に消す？もう一回押すと消えます";return}board=[];ls("tq_b",board);clr=0;$("cl").textContent="ランキングを消す";rank()};
+(function(){var q=location.search;if(!q)return;var n=ingest(q),m=q.match(/[?&]r=([\w-]+)/);if(n&&m){var o=dec(m[1]);if(o){$("ch").hidden=false;$("ch").textContent="🔥 "+o.n.slice(0,12)+"さんが "+(o.s|0)+"点 を出しました！超えられる？"}}else if(n){$("ch").hidden=false;$("ch").textContent="🏆 ランキングを"+n+"人分取り込みました！右上のボタンで見られます"}try{history.replaceState(null,"",location.pathname)}catch(e){}})();
+</script>
+</body>
+</html>
